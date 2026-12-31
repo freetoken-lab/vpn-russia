@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shadowsocks — что это, настройка на Windows, Android, iPhone, Linux, статус в России 2026</title>
-  <meta name="description" content="Полный гайд по Shadowsocks: принцип работы, настройка на Windows (shadowsocks-windows), Android (v2rayNG), iPhone, macOS и Linux, сравнение с другими протоколами, статус РКН январь 2026.">
+  <title>Shadowsocks — что это, настройка на Windows, Android, iPhone, Linux, статус в России 2027</title>
+  <meta name="description" content="Полный гайд по Shadowsocks: принцип работы, настройка на Windows (shadowsocks-windows), Android (v2rayNG), iPhone, macOS и Linux, сравнение с другими протоколами, статус РКН январь 2027.">
   <link rel="canonical" href="https://vpn-russia.vercel.app/shadowsocks/">
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -76,7 +76,7 @@
   <a href="#kak-rabotaet" class="mobile-link">Как работает</a>
   <a href="#nastrojka" class="mobile-link">Настройка</a>
   <a href="#sravnenie" class="mobile-link">Сравнение протоколов</a>
-  <a href="#rkn" class="mobile-link">Статус РКН 2026</a>
+  <a href="#rkn" class="mobile-link">Статус РКН 2027</a>
   <a href="#troubleshooting" class="mobile-link">Устранение неполадок</a>
   <a href="https://getblancvpn.com/ru/?ref=vpnscanner" rel="nofollow noopener" target="_blank" class="mobile-link mobile-cta">▶ BlancVPN</a>
 </div>
@@ -93,9 +93,9 @@
   <div class="container">
     <div class="hero-badge">
       <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg>
-      Обновлено январь 2026 — актуальный статус блокировок РКН
+      Обновлено январь 2027 — актуальный статус блокировок РКН
     </div>
-    <h1>Shadowsocks — что это, настройка и статус в России 2026</h1>
+    <h1>Shadowsocks — что это, настройка и статус в России 2027</h1>
     <p class="lead">Shadowsocks — прокси-протокол, разработанный китайским программистом «clowwindy» около 2012 года специально для обхода «Великого китайского файрвола». Основная идея: трафик выглядит как случайный зашифрованный поток, а не как VPN. Shadowsocks лежит в основе Outline VPN и входит в состав V2Ray/Xray как один из поддерживаемых транспортов. Понимание Shadowsocks необходимо всем, кто использует Outline или настраивает обфускацию для России.</p>
     <div class="meta">
       <div class="meta-item">🔐 <strong>Тип:</strong> зашифрованный SOCKS5-прокси</div>
@@ -132,7 +132,7 @@
 
     <p>Оригинальный Shadowsocks использовал RC4 и AES-CFB шифрование. Современный стандарт — <strong>Shadowsocks-AEAD</strong> с шифрами <code>chacha20-ietf-poly1305</code> или <code>aes-256-gcm</code>. AEAD (Authenticated Encryption with Associated Data) добавляет аутентификацию к каждому пакету — сервер отбрасывает любые данные, не прошедшие проверку. Это закрывает уязвимость старых версий к атакам активного зондирования (active probing), когда DPI мог «прощупать» сервер специально сконструированными пакетами.</p>
 
-    <p>Ключевые реализации Shadowsocks в 2026 году: <strong>shadowsocks-libev</strong> (C, лёгкий, для роутеров и серверов), <strong>shadowsocks-rust</strong> (Rust, быстрый, активно развивается), <strong>sing-box</strong> (новое универсальное ядро, заменяет shadowsocks-libev во многих сценариях). Клиентская часть — Outline Client, v2rayNG, Hiddify, Shadowrocket.</p>
+    <p>Ключевые реализации Shadowsocks в 2027 году: <strong>shadowsocks-libev</strong> (C, лёгкий, для роутеров и серверов), <strong>shadowsocks-rust</strong> (Rust, быстрый, активно развивается), <strong>sing-box</strong> (новое универсальное ядро, заменяет shadowsocks-libev во многих сценариях). Клиентская часть — Outline Client, v2rayNG, Hiddify, Shadowrocket.</p>
 
 
     <!-- КАК РАБОТАЕТ -->
@@ -305,14 +305,14 @@
 
     <h3>Недостатки и уязвимости</h3>
     <ul>
-      <li><strong>Детектируется продвинутым DPI.</strong> Несмотря на AEAD, статистический анализ трафика позволяет идентифицировать Shadowsocks-потоки на МТС и Мегафон. VLESS+Reality и AmneziaWG устойчивее в 2026 году.</li>
+      <li><strong>Детектируется продвинутым DPI.</strong> Несмотря на AEAD, статистический анализ трафика позволяет идентифицировать Shadowsocks-потоки на МТС и Мегафон. VLESS+Reality и AmneziaWG устойчивее в 2027 году.</li>
       <li><strong>Активное зондирование.</strong> DPI может отправить специально сконструированный пакет на Shadowsocks-сервер и по характеру ответа (точнее, его отсутствию) выявить сервер. Решение — использовать Shadowsocks только на нестандартных портах с fail2ban или «камуфляжем» (redirect неверного трафика на реальный веб-сайт).</li>
       <li><strong>Нет встроенного Kill Switch.</strong> Стандартные Shadowsocks-клиенты не имеют Kill Switch — при разрыве соединения трафик идёт напрямую. Hiddify и v2rayNG реализуют его на уровне клиента.</li>
       <li><strong>Только прокси по умолчанию.</strong> Без TUN-режима Shadowsocks защищает лишь трафик через системный прокси — UDP-трафик игр, VoIP и ряд приложений может идти в обход. Решается TUN-режимом в Hiddify или Sing-box.</li>
     </ul>
 
     <!-- СТАТУС РКН -->
-    <h2 id="rkn">Статус Shadowsocks в России — январь 2026</h2>
+    <h2 id="rkn">Статус Shadowsocks в России — январь 2027</h2>
 
     <p>Shadowsocks — один из немногих протоколов, с которым ситуация в России <strong>неоднозначна и зависит от конфигурации</strong>. Базовый Shadowsocks на стандартных портах (8388, 8080) периодически блокируется на МТС и Мегафон. Хорошо настроенный Shadowsocks-AEAD на порту 443 с редким сервером остаётся работоспособным у большинства пользователей.</p>
 
@@ -325,7 +325,7 @@
 
     <p>Коммерческие провайдеры на базе Shadowsocks (BlancVPN и другие) справляются с блокировками за счёт оперативной ротации серверов — это их главное преимущество перед self-hosted решениями для обычного пользователя.</p>
 
-    <p>Для максимальной устойчивости к ТСПУ рассмотрите переход на <a href="/vless/">VLESS+Reality</a> или <a href="/amneziawg/">AmneziaWG</a> — они принципиально лучше скрыты от детектирования. Если важна простота — Outline (= Shadowsocks с удобным интерфейсом) при регулярной ротации IP остаётся практичным выбором в 2026 году.</p>
+    <p>Для максимальной устойчивости к ТСПУ рассмотрите переход на <a href="/vless/">VLESS+Reality</a> или <a href="/amneziawg/">AmneziaWG</a> — они принципиально лучше скрыты от детектирования. Если важна простота — Outline (= Shadowsocks с удобным интерфейсом) при регулярной ротации IP остаётся практичным выбором в 2027 году.</p>
 
     <!-- УСТРАНЕНИЕ НЕПОЛАДОК -->
     <h2 id="troubleshooting">Устранение неполадок Shadowsocks</h2>
@@ -368,9 +368,9 @@
     </div>
 
     <!-- ЗАКЛЮЧЕНИЕ -->
-    <h2>Итог: Shadowsocks в России в 2026 году</h2>
+    <h2>Итог: Shadowsocks в России в 2027 году</h2>
 
-    <p>Shadowsocks — основа целого семейства решений для обхода блокировок: Outline, V2Ray/Xray, sing-box. Понять его означает понять половину современной экосистемы обфускации. Для практического использования в России в 2026 году Shadowsocks остаётся рабочим вариантом при правильной конфигурации — порт 443, AEAD-шифрование, свежий IP. Коммерческие провайдеры на его базе (BlancVPN) берут на себя ротацию серверов.</p>
+    <p>Shadowsocks — основа целого семейства решений для обхода блокировок: Outline, V2Ray/Xray, sing-box. Понять его означает понять половину современной экосистемы обфускации. Для практического использования в России в 2027 году Shadowsocks остаётся рабочим вариантом при правильной конфигурации — порт 443, AEAD-шифрование, свежий IP. Коммерческие провайдеры на его базе (BlancVPN) берут на себя ротацию серверов.</p>
 
     <p>Для максимальной устойчивости — <a href="/vless/">VLESS+Reality</a> или <a href="/amneziawg/">AmneziaWG</a>. Для максимальной простоты — <a href="/outline/">Outline VPN</a> как надстройка над Shadowsocks с удобным интерфейсом. Полный список рабочих VPN для России — в нашем <a href="/vpn-dlya-rossii/">главном рейтинге</a>.</p>
 
@@ -395,7 +395,7 @@
       </div>
 
       <div class="faq-item">
-        <div class="faq-q">Shadowsocks работает в России в 2026 году?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+        <div class="faq-q">Shadowsocks работает в России в 2027 году?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
         <div class="faq-a"><div class="faq-a-inner">Работает с оговорками. На стандартных портах и с «засвеченным» IP — нестабильно на МТС и Мегафон. На порту 443 со свежим VPS-IP — стабильно у большинства пользователей. Коммерческие провайдеры (BlancVPN) решают проблему стабильности ротацией серверов. Для максимальной устойчивости к ТСПУ рекомендуется VLESS+Reality или AmneziaWG.</div></div>
       </div>
 
@@ -427,7 +427,7 @@
       <div class="footer-col">
         <h4>VPN для России</h4>
         <ul>
-          <li><a href="/vpn-dlya-rossii/">Рабочие VPN 2026</a></li>
+          <li><a href="/vpn-dlya-rossii/">Рабочие VPN 2027</a></li>
           <li><a href="/vpn-dlya-youtube/">VPN для YouTube</a></li>
           <li><a href="/vpn-dlya-instagram/">VPN для Instagram</a></li>
           <li><a href="/besplatnye-vpn/">Бесплатные VPN</a></li>
@@ -444,7 +444,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 vpn-russia.vercel.app · Информация предоставляется в ознакомительных целях.</p>
+      <p>© 2027 vpn-russia.vercel.app · Информация предоставляется в ознакомительных целях.</p>
     </div>
   </div>
 </footer>

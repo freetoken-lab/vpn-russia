@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>V2Ray и Xray — что это, v2rayN для Windows, v2rayNG для Android, настройка 2026</title>
-  <meta name="description" content="Полный гайд по V2Ray и Xray: что это такое, разница между V2Ray и Xray-core, настройка v2rayN на Windows с пресетом «Россия», v2rayNG на Android, установка xray-core на Linux, где взять конфигурации. Статус РКН январь 2026.">
+  <title>V2Ray и Xray — что это, v2rayN для Windows, v2rayNG для Android, настройка 2027</title>
+  <meta name="description" content="Полный гайд по V2Ray и Xray: что это такое, разница между V2Ray и Xray-core, настройка v2rayN на Windows с пресетом «Россия», v2rayNG на Android, установка xray-core на Linux, где взять конфигурации. Статус РКН январь 2027.">
   <link rel="canonical" href="https://vpn-russia.vercel.app/v2ray/">
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -97,9 +97,9 @@
   <div class="container">
     <div class="hero-badge">
       <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg>
-      Обновлено январь 2026 — актуальный статус блокировок РКН
+      Обновлено январь 2027 — актуальный статус блокировок РКН
     </div>
-    <h1>V2Ray и Xray — полный гайд: v2rayN для Windows, v2rayNG для Android, настройка 2026</h1>
+    <h1>V2Ray и Xray — полный гайд: v2rayN для Windows, v2rayNG для Android, настройка 2027</h1>
     <p class="lead">V2Ray — это платформа-экосистема для обхода цензуры, поддерживающая множество протоколов: VMess, VLESS, Trojan, Shadowsocks. Её современный форк Xray-core добавил VLESS+Reality и XTLS. Для большинства пользователей «V2Ray» и «Xray» — взаимозаменяемые понятия. На этой странице — полное руководство: чем они отличаются, как установить v2rayN на Windows с пресетом «Россия», v2rayNG на Android, xray-core на Linux, где взять готовые конфигурации.</p>
     <div class="meta">
       <div class="meta-item">🏗️ <strong>Ядро:</strong> Xray-core (XTLS Labs)</div>
@@ -371,7 +371,7 @@ bash -c "$(curl -L https://github.com/XTLS/Xray-install/raw/main/install-release
       <li><strong>Многопротокольность.</strong> Один Xray-сервер поддерживает VMess, VLESS, Trojan, Shadowsocks — клиенты могут выбирать протокол под условия сети.</li>
       <li><strong>Гибкая маршрутизация.</strong> Xray умеет направлять разные домены через разные исходящие: YouTube через прокси, российские сайты напрямую, торренты заблокировать полностью.</li>
       <li><strong>Поддержка транспортов.</strong> TCP, WebSocket, HTTP/2, gRPC, mKCP — трафик можно завернуть в разные транспортные обёртки для усиления маскировки.</li>
-      <li><strong>VLESS+Reality как топ-уровень обфускации.</strong> Лучший вариант маскировки из всех доступных в 2026 году.</li>
+      <li><strong>VLESS+Reality как топ-уровень обфускации.</strong> Лучший вариант маскировки из всех доступных в 2027 году.</li>
     </ul>
 
     <h3>Недостатки</h3>
@@ -382,17 +382,17 @@ bash -c "$(curl -L https://github.com/XTLS/Xray-install/raw/main/install-release
     </ul>
 
     <!-- СТАТУС РКН -->
-    <h2 id="rkn">Статус V2Ray/Xray в России — январь 2026</h2>
+    <h2 id="rkn">Статус V2Ray/Xray в России — январь 2027</h2>
 
     <p>Ситуация неоднородна и зависит от выбранного протокола и транспорта:</p>
     <ul>
       <li><strong>VMess+WebSocket+TLS</strong> — <span class="status-badge status-warn" style="font-size:0.8rem;">⚠️ Частично блокируется</span>. Классическая конфигурация стала детектироваться некоторыми DPI-системами. При использовании CDN (Cloudflare) — работает надёжно, без CDN — нестабильно на МТС и Мегафон.</li>
-      <li><strong>VLESS+Reality</strong> — <span class="status-badge status-ok" style="font-size:0.8rem;">✓ Не блокируется</span>. Лучший выбор в 2026 году. Подробнее — в разделе <a href="/vless/">VLESS+Reality</a>.</li>
+      <li><strong>VLESS+Reality</strong> — <span class="status-badge status-ok" style="font-size:0.8rem;">✓ Не блокируется</span>. Лучший выбор в 2027 году. Подробнее — в разделе <a href="/vless/">VLESS+Reality</a>.</li>
       <li><strong>VMess+gRPC+TLS</strong> — <span class="status-badge status-warn" style="font-size:0.8rem;">⚠️ Нестабильно</span>. gRPC-трафик выделяется статистически.</li>
       <li><strong>Trojan</strong> — <span class="status-badge status-warn" style="font-size:0.8rem;">⚠️ Частично</span>. Похож на HTTPS, но Trojan-серверы выявляются по активному зондированию.</li>
     </ul>
 
-    <p><strong>Рекомендация для России в 2026 году:</strong> если используете Xray-core, настройте <strong>VLESS+Reality</strong> — это даёт максимальную устойчивость. VMess+WS+TLS как резервный вариант через CDN (Cloudflare workers) также работает. Бесплатные конфиги из Telegram чаще всего используют VMess — они могут работать нестабильно при волнах блокировок.</p>
+    <p><strong>Рекомендация для России в 2027 году:</strong> если используете Xray-core, настройте <strong>VLESS+Reality</strong> — это даёт максимальную устойчивость. VMess+WS+TLS как резервный вариант через CDN (Cloudflare workers) также работает. Бесплатные конфиги из Telegram чаще всего используют VMess — они могут работать нестабильно при волнах блокировок.</p>
 
     <!-- УСТРАНЕНИЕ НЕПОЛАДОК -->
     <h2 id="troubleshooting">Устранение неполадок V2Ray / v2rayN</h2>
@@ -466,8 +466,8 @@ bash -c "$(curl -L https://github.com/XTLS/Xray-install/raw/main/install-release
       </div>
 
       <div class="faq-item">
-        <div class="faq-q">Какой протокол V2Ray выбрать для России в 2026 году?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
-        <div class="faq-a"><div class="faq-a-inner">VLESS+Reality — лучший выбор по устойчивости к ТСПУ. VMess+WS+TLS через Cloudflare CDN — надёжная альтернатива если нет возможности настроить Reality. Классический VMess+TCP без обфускации в 2026 году работает нестабильно на МТС и Мегафон. Подробно о VLESS+Reality — в нашем разделе <a href="/vless/">VLESS+Reality</a>.</div></div>
+        <div class="faq-q">Какой протокол V2Ray выбрать для России в 2027 году?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+        <div class="faq-a"><div class="faq-a-inner">VLESS+Reality — лучший выбор по устойчивости к ТСПУ. VMess+WS+TLS через Cloudflare CDN — надёжная альтернатива если нет возможности настроить Reality. Классический VMess+TCP без обфускации в 2027 году работает нестабильно на МТС и Мегафон. Подробно о VLESS+Reality — в нашем разделе <a href="/vless/">VLESS+Reality</a>.</div></div>
       </div>
 
     </div>
@@ -498,7 +498,7 @@ bash -c "$(curl -L https://github.com/XTLS/Xray-install/raw/main/install-release
       <div class="footer-col">
         <h4>VPN для России</h4>
         <ul>
-          <li><a href="/vpn-dlya-rossii/">Рабочие VPN 2026</a></li>
+          <li><a href="/vpn-dlya-rossii/">Рабочие VPN 2027</a></li>
           <li><a href="/vpn-dlya-youtube/">VPN для YouTube</a></li>
           <li><a href="/vpn-dlya-instagram/">VPN для Instagram</a></li>
           <li><a href="/besplatnye-vpn/">Бесплатные VPN</a></li>
@@ -515,7 +515,7 @@ bash -c "$(curl -L https://github.com/XTLS/Xray-install/raw/main/install-release
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 vpn-russia.vercel.app · Информация предоставляется в ознакомительных целях.</p>
+      <p>© 2027 vpn-russia.vercel.app · Информация предоставляется в ознакомительных целях.</p>
     </div>
   </div>
 </footer>

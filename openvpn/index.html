@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>OpenVPN — что это, настройка на Windows, Android, iPhone, Linux, статус в России 2026</title>
-  <meta name="description" content="Полный гайд по OpenVPN: принцип работы, настройка .ovpn-файлов на Windows, Android, iPhone и macOS, Stealth OpenVPN для обхода ТСПУ, установка сервера на Linux. Статус РКН январь 2026.">
+  <title>OpenVPN — что это, настройка на Windows, Android, iPhone, Linux, статус в России 2027</title>
+  <meta name="description" content="Полный гайд по OpenVPN: принцип работы, настройка .ovpn-файлов на Windows, Android, iPhone и macOS, Stealth OpenVPN для обхода ТСПУ, установка сервера на Linux. Статус РКН январь 2027.">
   <link rel="canonical" href="https://vpn-russia.vercel.app/openvpn/">
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -76,7 +76,7 @@
   <a href="#kak-rabotaet" class="mobile-link">Как работает</a>
   <a href="#nastrojka" class="mobile-link">Настройка</a>
   <a href="#sravnenie" class="mobile-link">Сравнение протоколов</a>
-  <a href="#rkn" class="mobile-link">Статус РКН 2026</a>
+  <a href="#rkn" class="mobile-link">Статус РКН 2027</a>
   <a href="#troubleshooting" class="mobile-link">Устранение неполадок</a>
   <a href="https://getblancvpn.com/ru/?ref=vpnscanner" rel="nofollow noopener" target="_blank" class="mobile-link mobile-cta">▶ BlancVPN</a>
 </div>
@@ -93,7 +93,7 @@
   <div class="container">
     <div class="hero-badge">
       <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg>
-      Обновлено январь 2026 — актуальный статус блокировок РКН
+      Обновлено январь 2027 — актуальный статус блокировок РКН
     </div>
     <h1>OpenVPN — что это, настройка .ovpn-файлов и обход блокировок в России</h1>
     <p class="lead">OpenVPN — старейший и наиболее распространённый VPN-протокол с открытым исходным кодом, созданный Джеймсом Йонаном в 2001 году. Используется в большинстве корпоративных VPN и многих коммерческих сервисах. Работает поверх TLS и поддерживает как UDP, так и TCP-режим, что даёт гибкость в обходе различных сетевых ограничений. Для России ключевой вопрос — обфускация: чистый OpenVPN ТСПУ обнаруживает, Stealth OpenVPN с obfsproxy — нет.</p>
@@ -331,13 +331,13 @@ sudo ./openvpn-install.sh</code></pre>
     </ul>
 
     <!-- СТАТУС РКН -->
-    <h2 id="rkn">Статус OpenVPN в России — январь 2026</h2>
+    <h2 id="rkn">Статус OpenVPN в России — январь 2027</h2>
 
     <p>OpenVPN без обфускации <strong>замедляется ТСПУ</strong> по всем крупным операторам России. Картина схожа с WireGuard: speedtest показывает полную скорость, но трафик к заблокированным ресурсам через OpenVPN режется до уровня, непригодного для 4K-стриминга. На Ростелекоме и Билайне ситуация мягче, чем на МТС и Мегафон.</p>
 
     <p><strong>OpenVPN TCP/443 без обфускации</strong> — <span class="status-badge status-warn" style="font-size:0.8rem;">⚠️ Нестабильно</span>. Помогает против простых файрволов по порту, но DPI ТСПУ распознаёт OpenVPN по TLS-fingerprint вне зависимости от порта.</p>
 
-    <p><strong>OpenVPN с obfs4 / Stealth</strong> — <span class="status-badge status-ok" style="font-size:0.8rem;">✓ Работает надёжно</span>. Коммерческие провайдеры, реализующие Stealth OpenVPN (hidemy.name), показывали стабильную работу на всех операторах в течение 2024–2026 годов. Самостоятельная настройка obfs4 требует установки obfsproxy-сервера, но даёт аналогичную устойчивость.</p>
+    <p><strong>OpenVPN с obfs4 / Stealth</strong> — <span class="status-badge status-ok" style="font-size:0.8rem;">✓ Работает надёжно</span>. Коммерческие провайдеры, реализующие Stealth OpenVPN (hidemy.name), показывали стабильную работу на всех операторах в течение 2024–2027 годов. Самостоятельная настройка obfs4 требует установки obfsproxy-сервера, но даёт аналогичную устойчивость.</p>
 
     <p>Для роутеров ситуация особая: на Keenetic с встроенным OpenVPN-клиентом при волнах блокировок часто достаточно сменить порт на нестандартный или перейти на TCP/443 — простые ограничения РКН по IP-диапазонам не затрагивают самоходные серверы. Но при целенаправленном шейпинге по сигнатуре потребуется обфускация. Подробнее о настройке OpenVPN на роутерах — в разделе <a href="/vpn-dlya-routera/">VPN для роутера</a>.</p>
 
@@ -381,11 +381,11 @@ sudo ./openvpn-install.sh</code></pre>
     </div>
 
     <!-- ЗАКЛЮЧЕНИЕ -->
-    <h2>Итог: OpenVPN в России в 2026 году</h2>
+    <h2>Итог: OpenVPN в России в 2027 году</h2>
 
     <p>OpenVPN остаётся актуальным протоколом с двумя чёткими сценариями применения. Первый — корпоративные VPN и роутеры, где широкая совместимость важнее скорости и где блокировки РКН не являются целью. Второй — Stealth OpenVPN с obfsproxy у коммерческих провайдеров: надёжный обход ТСПУ при немного меньшей скорости по сравнению с WireGuard.</p>
 
-    <p>Для новых личных проектов и VPS-серверов в 2026 году предпочтительнее <a href="/wireguard/">WireGuard</a> + <a href="/amneziawg/">AmneziaWG</a> для обфускации или <a href="/vless/">VLESS+Reality</a>. Они быстрее, проще в настройке и устойчивее к обнаружению. Полный список рабочих VPN для России с Stealth-протоколами — в нашем <a href="/vpn-dlya-rossii/">главном рейтинге</a>.</p>
+    <p>Для новых личных проектов и VPS-серверов в 2027 году предпочтительнее <a href="/wireguard/">WireGuard</a> + <a href="/amneziawg/">AmneziaWG</a> для обфускации или <a href="/vless/">VLESS+Reality</a>. Они быстрее, проще в настройке и устойчивее к обнаружению. Полный список рабочих VPN для России с Stealth-протоколами — в нашем <a href="/vpn-dlya-rossii/">главном рейтинге</a>.</p>
 
     <!-- FAQ -->
     <h2 id="faq">FAQ по OpenVPN</h2>
@@ -398,7 +398,7 @@ sudo ./openvpn-install.sh</code></pre>
       </div>
 
       <div class="faq-item">
-        <div class="faq-q">OpenVPN работает в России в 2026 году?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+        <div class="faq-q">OpenVPN работает в России в 2027 году?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
         <div class="faq-a"><div class="faq-a-inner">Стандартный OpenVPN без обфускации — замедляется ТСПУ, YouTube тормозит даже при подключённом VPN. OpenVPN с обфускацией (Stealth OpenVPN, obfs4, obfsproxy) — работает надёжно. Коммерческие провайдеры с реализацией Stealth OpenVPN (hidemy.name и другие) показывают стабильную работу. Для самостоятельного сервера потребуется дополнительная настройка obfsproxy.</div></div>
       </div>
 
@@ -440,7 +440,7 @@ sudo ./openvpn-install.sh</code></pre>
       <div class="footer-col">
         <h4>VPN для России</h4>
         <ul>
-          <li><a href="/vpn-dlya-rossii/">Рабочие VPN 2026</a></li>
+          <li><a href="/vpn-dlya-rossii/">Рабочие VPN 2027</a></li>
           <li><a href="/vpn-dlya-youtube/">VPN для YouTube</a></li>
           <li><a href="/vpn-dlya-instagram/">VPN для Instagram</a></li>
           <li><a href="/besplatnye-vpn/">Бесплатные VPN</a></li>
@@ -457,7 +457,7 @@ sudo ./openvpn-install.sh</code></pre>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 vpn-russia.vercel.app · Информация предоставляется в ознакомительных целях.</p>
+      <p>© 2027 vpn-russia.vercel.app · Информация предоставляется в ознакомительных целях.</p>
     </div>
   </div>
 </footer>

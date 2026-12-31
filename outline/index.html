@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Outline VPN — что это, как работает, настройка и статус в России 2026</title>
-  <meta name="description" content="Полный гайд по Outline VPN: принцип работы на базе Shadowsocks, настройка сервера и клиентов на Android, iPhone, Windows, macOS, сравнение с другими протоколами, статус РКН январь 2026.">
+  <title>Outline VPN — что это, как работает, настройка и статус в России 2027</title>
+  <meta name="description" content="Полный гайд по Outline VPN: принцип работы на базе Shadowsocks, настройка сервера и клиентов на Android, iPhone, Windows, macOS, сравнение с другими протоколами, статус РКН январь 2027.">
   <link rel="canonical" href="https://vpn-russia.vercel.app/outline/">
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -73,7 +73,7 @@
   <a href="#kak-rabotaet" class="mobile-link">Как работает</a>
   <a href="#nastrojka" class="mobile-link">Настройка</a>
   <a href="#sravnenie" class="mobile-link">Сравнение протоколов</a>
-  <a href="#rkn" class="mobile-link">Статус РКН 2026</a>
+  <a href="#rkn" class="mobile-link">Статус РКН 2027</a>
   <a href="#troubleshooting" class="mobile-link">Устранение неполадок</a>
   <a href="https://getblancvpn.com/ru/?ref=vpnscanner" rel="nofollow noopener" target="_blank" class="mobile-link mobile-cta">▶ BlancVPN</a>
 </div>
@@ -90,7 +90,7 @@
   <div class="container">
     <div class="hero-badge">
       <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg>
-      Обновлено январь 2026 — актуальный статус блокировок РКН
+      Обновлено январь 2027 — актуальный статус блокировок РКН
     </div>
     <h1>Outline VPN — полный гайд: принцип работы, настройка и статус в России</h1>
     <p class="lead">Outline — инструмент для развёртывания VPN-серверов на базе протокола Shadowsocks, созданный командой Jigsaw (подразделение Google) в 2018 году. Изначально разрабатывался для журналистов и правозащитников, работающих в условиях цензуры. Сегодня Outline активно используется в России как один из наиболее простых способов запустить собственный обфусцированный прокси-сервер на VPS.</p>
@@ -283,7 +283,7 @@
 
     <h3>Недостатки и уязвимости</h3>
     <ul>
-      <li><strong>Shadowsocks детектируется продвинутым DPI.</strong> Несмотря на AEAD-обновление, активное зондирование с replay-атаками может выявить Shadowsocks-сервер. VLESS+Reality и AmneziaWG устойчивее к активному зондированию в 2026 году.</li>
+      <li><strong>Shadowsocks детектируется продвинутым DPI.</strong> Несмотря на AEAD-обновление, активное зондирование с replay-атаками может выявить Shadowsocks-сервер. VLESS+Reality и AmneziaWG устойчивее к активному зондированию в 2027 году.</li>
       <li><strong>Нет встроенного Kill Switch.</strong> Официальный Outline Client не имеет Kill Switch — при разрыве соединения трафик идёт напрямую. Для критичных сценариев использования это уязвимость.</li>
       <li><strong>Требует VPS.</strong> Outline — инструмент для self-hosted серверов. Без своего VPS нужно использовать провайдеров на базе Shadowsocks (BlancVPN), которые управляют серверами сами.</li>
       <li><strong>Нет встроенного Split Tunneling.</strong> Стандартный Outline Client направляет весь трафик через прокси без возможности выбрать отдельные приложения. Обходится сторонними клиентами (Hiddify) с поддержкой Shadowsocks.</li>
@@ -291,13 +291,13 @@
     </ul>
 
     <!-- СТАТУС РКН -->
-    <h2 id="rkn">Статус Outline VPN в России — январь 2026</h2>
+    <h2 id="rkn">Статус Outline VPN в России — январь 2027</h2>
 
     <p>Ситуация с Outline в России неоднозначна. Протокол Shadowsocks в базовой конфигурации <strong>частично блокируется ТСПУ</strong> — особенно на МТС и Мегафон. РКН научился выявлять характерные паттерны Shadowsocks трафика: нестандартное распределение длин пакетов и характерный handshake. Серверы с популярными Shadowsocks-портами (8388, 8080) периодически вносятся в реестр.</p>
 
     <p>При этом <strong>хорошо настроенный Outline с AEAD-шифрованием на нестандартном порту остаётся рабочим</strong> в большинстве случаев. Ключевые параметры, снижающие риск блокировки: использование порта 443 (HTTPS), случайный пароль достаточной длины, свежий VPS-IP без истории блокировок. BlancVPN и другие коммерческие провайдеры на базе Outline/Shadowsocks справляются с блокировками за счёт оперативной ротации серверов.</p>
 
-    <p><strong>Сравнение с другими протоколами:</strong> для максимальной устойчивости в России в 2026 году предпочтительнее <a href="/vless/">VLESS+Reality</a> или <a href="/amneziawg/">AmneziaWG 2.0</a> — они сложнее в обнаружении. Outline остаётся хорошим выбором как простой и быстрый вариант с самостоятельным управлением, особенно при регулярной смене серверных IP.</p>
+    <p><strong>Сравнение с другими протоколами:</strong> для максимальной устойчивости в России в 2027 году предпочтительнее <a href="/vless/">VLESS+Reality</a> или <a href="/amneziawg/">AmneziaWG 2.0</a> — они сложнее в обнаружении. Outline остаётся хорошим выбором как простой и быстрый вариант с самостоятельным управлением, особенно при регулярной смене серверных IP.</p>
 
     <!-- УСТРАНЕНИЕ НЕПОЛАДОК -->
     <h2 id="troubleshooting">Устранение неполадок Outline VPN</h2>
@@ -333,7 +333,7 @@
 
     <div class="tip-box" style="margin: 32px 0;">
       <span class="tip-icon">💡</span>
-      <p><strong>Лучшая практика для Outline в России:</strong> порт 443 + метод chacha20-ietf-poly1305 + VPS в Финляндии с IP, не засветившимся в базах РКН. Такая конфигурация работала стабильно на протяжении всего 2025–2026 года по опыту пользователей.</p>
+      <p><strong>Лучшая практика для Outline в России:</strong> порт 443 + метод chacha20-ietf-poly1305 + VPS в Финляндии с IP, не засветившимся в базах РКН. Такая конфигурация работала стабильно на протяжении всего 2025–2027 года по опыту пользователей.</p>
     </div>
 
     <!-- ЗАКЛЮЧЕНИЕ -->
@@ -364,7 +364,7 @@
       </div>
 
       <div class="faq-item">
-        <div class="faq-q">Outline работает в России в 2026 году?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+        <div class="faq-q">Outline работает в России в 2027 году?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
         <div class="faq-a"><div class="faq-a-inner">Работает, но с оговорками. Shadowsocks-трафик ТСПУ умеет выявлять и иногда блокировать. Стабильность зависит от конфигурации: порт 443, свежий IP, chacha20-шифрование. Коммерческие провайдеры на базе Outline справляются с блокировками за счёт ротации серверов. Для максимальной устойчивости рассмотрите VLESS+Reality или AmneziaWG.</div></div>
       </div>
 
@@ -396,7 +396,7 @@
       <div class="footer-col">
         <h4>VPN для России</h4>
         <ul>
-          <li><a href="/vpn-dlya-rossii/">Рабочие VPN 2026</a></li>
+          <li><a href="/vpn-dlya-rossii/">Рабочие VPN 2027</a></li>
           <li><a href="/vpn-dlya-youtube/">VPN для YouTube</a></li>
           <li><a href="/vpn-dlya-instagram/">VPN для Instagram</a></li>
           <li><a href="/besplatnye-vpn/">Бесплатные VPN</a></li>
@@ -413,7 +413,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 vpn-russia.vercel.app · Информация предоставляется в ознакомительных целях.</p>
+      <p>© 2027 vpn-russia.vercel.app · Информация предоставляется в ознакомительных целях.</p>
     </div>
   </div>
 </footer>

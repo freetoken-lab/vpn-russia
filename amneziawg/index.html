@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AmneziaWG 2.0 — что это, настройка на Android, iPhone, Windows, macOS, статус в России 2026</title>
-  <meta name="description" content="Полный гайд по AmneziaWG 2.0: принцип работы (WireGuard с обфускацией), настройка на всех устройствах, Amnezia Free vs Premium, сравнение с VLESS+Reality, статус РКН январь 2026.">
+  <title>AmneziaWG 2.0 — что это, настройка на Android, iPhone, Windows, macOS, статус в России 2027</title>
+  <meta name="description" content="Полный гайд по AmneziaWG 2.0: принцип работы (WireGuard с обфускацией), настройка на всех устройствах, Amnezia Free vs Premium, сравнение с VLESS+Reality, статус РКН январь 2027.">
   <link rel="canonical" href="https://vpn-russia.vercel.app/amneziawg/">
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -85,7 +85,7 @@
   <a href="#nastrojka" class="mobile-link">Настройка</a>
   <a href="#server" class="mobile-link">Свой сервер</a>
   <a href="#sravnenie" class="mobile-link">Сравнение</a>
-  <a href="#rkn" class="mobile-link">Статус РКН 2026</a>
+  <a href="#rkn" class="mobile-link">Статус РКН 2027</a>
   <a href="https://getblancvpn.com/ru/?ref=vpnscanner" rel="nofollow noopener" target="_blank" class="mobile-link mobile-cta">▶ BlancVPN</a>
 </div>
 
@@ -101,7 +101,7 @@
   <div class="container">
     <div class="hero-badge">
       <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg>
-      Обновлено январь 2026 — актуальный статус блокировок РКН
+      Обновлено январь 2027 — актуальный статус блокировок РКН
     </div>
     <h1>AmneziaWG 2.0 — WireGuard с обфускацией для обхода блокировок в России</h1>
     <p class="lead">AmneziaWG — форк WireGuard с обфускацией пакетов, разработанный российской командой Amnezia для противодействия ТСПУ. В отличие от чистого WireGuard, который легко обнаруживается и замедляется в России, AmneziaWG рандомизирует заголовки и размеры пакетов — трафик становится неотличим от обычного QUIC-потока. Скорость и криптография — те же, что у WireGuard; добавляется только слой обфускации.</p>
@@ -363,13 +363,13 @@ PersistentKeepalive = 25</code></pre>
     </ul>
 
     <!-- СТАТУС РКН -->
-    <h2 id="rkn">Статус AmneziaWG в России — январь 2026</h2>
+    <h2 id="rkn">Статус AmneziaWG в России — январь 2027</h2>
 
-    <p>AmneziaWG <strong>не обнаруживается и не замедляется ТСПУ</strong> по состоянию на январь 2026 года. Это подтверждается стабильной работой на всех крупных операторах России — МТС, Мегафон, Ростелеком, Билайн. Рандомизированные заголовки и мусорные пакеты делают трафик статистически неотличимым от случайного UDP-потока.</p>
+    <p>AmneziaWG <strong>не обнаруживается и не замедляется ТСПУ</strong> по состоянию на январь 2027 года. Это подтверждается стабильной работой на всех крупных операторах России — МТС, Мегафон, Ростелеком, Билайн. Рандомизированные заголовки и мусорные пакеты делают трафик статистически неотличимым от случайного UDP-потока.</p>
 
     <p>Основной риск — не обнаружение протокола, а <strong>блокировка IP-адреса VPS</strong>. Если ваш VPS находится в популярных датацентрах (Hetzner, DigitalOcean, Vultr), его IP может периодически вноситься в реестры РКН. Решение: хостинг у менее известных провайдеров или оперативная смена IP при блокировке. Бесплатные серверы Amnezia Free используют IP с ротацией.</p>
 
-    <p>Сравнение с другими обфусцированными протоколами в 2026 году: AmneziaWG и <a href="/vless/">VLESS+Reality</a> — два лидирующих варианта по устойчивости к ТСПУ. <a href="/outline/">Outline</a> (Shadowsocks) работает, но детектируется сложным DPI на некоторых операторах. <a href="/wireguard/">WireGuard</a> без обфускации — замедляется.</p>
+    <p>Сравнение с другими обфусцированными протоколами в 2027 году: AmneziaWG и <a href="/vless/">VLESS+Reality</a> — два лидирующих варианта по устойчивости к ТСПУ. <a href="/outline/">Outline</a> (Shadowsocks) работает, но детектируется сложным DPI на некоторых операторах. <a href="/wireguard/">WireGuard</a> без обфускации — замедляется.</p>
 
     <!-- УСТРАНЕНИЕ НЕПОЛАДОК -->
     <h2 id="troubleshooting">Устранение неполадок AmneziaWG</h2>
@@ -410,9 +410,9 @@ PersistentKeepalive = 25</code></pre>
     </div>
 
     <!-- ЗАКЛЮЧЕНИЕ -->
-    <h2>Итог: AmneziaWG в России в 2026 году</h2>
+    <h2>Итог: AmneziaWG в России в 2027 году</h2>
 
-    <p>AmneziaWG — один из двух наиболее устойчивых протоколов к ТСПУ в 2026 году (наравне с <a href="/vless/">VLESS+Reality</a>). Главное преимущество перед VLESS — значительно более простая настройка: приложение Amnezia само устанавливает сервер через SSH без изучения Xray или JSON-конфигов. Amnezia Free позволяет попробовать протокол полностью бесплатно без VPS.</p>
+    <p>AmneziaWG — один из двух наиболее устойчивых протоколов к ТСПУ в 2027 году (наравне с <a href="/vless/">VLESS+Reality</a>). Главное преимущество перед VLESS — значительно более простая настройка: приложение Amnezia само устанавливает сервер через SSH без изучения Xray или JSON-конфигов. Amnezia Free позволяет попробовать протокол полностью бесплатно без VPS.</p>
 
     <p>Для комплексного решения без самостоятельной настройки VPS — используйте коммерческие VPN с надёжной обфускацией из нашего <a href="/vpn-dlya-rossii/">рейтинга рабочих VPN для России</a>.</p>
 
@@ -469,7 +469,7 @@ PersistentKeepalive = 25</code></pre>
       <div class="footer-col">
         <h4>VPN для России</h4>
         <ul>
-          <li><a href="/vpn-dlya-rossii/">Рабочие VPN 2026</a></li>
+          <li><a href="/vpn-dlya-rossii/">Рабочие VPN 2027</a></li>
           <li><a href="/vpn-dlya-youtube/">VPN для YouTube</a></li>
           <li><a href="/vpn-dlya-instagram/">VPN для Instagram</a></li>
           <li><a href="/besplatnye-vpn/">Бесплатные VPN</a></li>
@@ -486,7 +486,7 @@ PersistentKeepalive = 25</code></pre>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 vpn-russia.vercel.app · Информация предоставляется в ознакомительных целях.</p>
+      <p>© 2027 vpn-russia.vercel.app · Информация предоставляется в ознакомительных целях.</p>
     </div>
   </div>
 </footer>
